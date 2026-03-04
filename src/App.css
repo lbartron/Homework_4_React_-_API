@@ -1,0 +1,50 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+#search-input{
+  
+}
+
+#details-page{
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+#details-image{
+  width: 300px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+#details-text{
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-right: auto;
+}
+
+#book-list{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.book-entry{
+  width: 160px;
+}
+
+.book-entry-image{
+  height: 240px;
+  width: 160px;
+  object-fit: cover;
+  display: block;
+  background: #534d4d;
+}
+
+.card {
+  padding: 2em;
+}
